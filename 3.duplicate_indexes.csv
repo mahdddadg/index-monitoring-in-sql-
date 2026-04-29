@@ -1,0 +1,13 @@
+﻿PK__employee__7838F2655B2E0498;CLUSTERED;employee_log;logid;2
+PK__employee__7838F2656A859A6E;CLUSTERED;employee_log;logid;2
+PK__employee__7838F265C866DB86;CLUSTERED;employeelogs;logid;1
+PK_employees;CLUSTERED;Employees;EmployeeID;1
+PK_orders;CLUSTERED;Orders;OrderID;1
+inx_sales_products;NONCLUSTERED;Products;Product;1
+PK_products;CLUSTERED;Products;ProductID;1
+idx_sales_customers;NONCLUSTERED;Customers;Country;1
+PK_customers;CLUSTERED;Customers;CustomerID;1
+ind_dbsalescustomers_score_country;NONCLUSTERED;dbcustomers;Country;1
+ind_dbcustomers_firstname;NONCLUSTERED COLUMNSTORE;dbcustomers;FirstName;1
+ind_dbcustomers_lastname;NONCLUSTERED;dbcustomers;LastName;1
+ind_dbsalescustomers_score_country;NONCLUSTERED;dbcustomers;Score;1
